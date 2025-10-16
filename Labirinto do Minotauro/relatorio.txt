@@ -1,0 +1,31 @@
+Rodada 1:
+- Prisioneiro em 1
+Rodada 2:
+- Prisioneiro em 6
+Rodada 3:
+- Prisioneiro em 11
+Rodada 4:
+- Prisioneiro em 12
+Rodada 5:
+- Prisioneiro em 13
+Rodada 6:
+- Prisioneiro em 18
+Rodada 7:
+- Prisioneiro em 17
+Rodada 8:
+- Prisioneiro em 16
+Rodada 9:
+- Prisioneiro em 15
+Rodada 10:
+- Prisioneiro em 5
+Rodada 11:
+- Prisioneiro em 6
+Rodada 12:
+- Prisioneiro em 7
+Rodada 13:
+- Prisioneiro em 2
+Rodada 14:
+- Prisioneiro em 1
+Rodada 15:
+- Prisioneiro em 2
+Prisioneiro não conseguiu sair a tempo.
